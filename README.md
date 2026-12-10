@@ -19,7 +19,7 @@ and the network it all runs on.
 
 ## GitHub stats
 
-![GitHub stats of antonsiekmann: stars, commits, pull requests and issues](profile/stats.svg)
+![GitHub stats of antonsiekmann: total commits in public repositories](profile/stats.svg)
 
 ## Where the rest is
 
